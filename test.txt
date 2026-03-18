@@ -1,0 +1,5 @@
+Hello, this is a test file!
+
+This is a second line.
+
+Testing keyboard input simulation.
